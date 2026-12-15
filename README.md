@@ -1,4 +1,4 @@
-## Dominique Plummeridge
+## D Plummeridge
 
 Head of Engineering at Asana Rebel in Berlin, leading mobile, backend, QA and data teams across a portfolio of consumer health and fitness apps.
 
